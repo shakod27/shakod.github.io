@@ -144,6 +144,15 @@ color:#666;
 text-align:center;
 }
 
+.gallery.two{
+grid-template-columns:repeat(2, 1fr);
+}
+
+.gallery.one{
+grid-template-columns:minmax(0, 440px);
+justify-content:center;
+}
+
 @media (max-width:640px){
 .gallery{
 grid-template-columns:1fr;
